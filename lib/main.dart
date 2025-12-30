@@ -7,7 +7,6 @@ import 'presentation/home_screen.dart';
 Future<void> main() async {
   WidgetsFlutterBinding.ensureInitialized();
   
-  // دریافت لیست دوربین‌ها
   List<CameraDescription> cameras = [];
   try {
     cameras = await availableCameras();
